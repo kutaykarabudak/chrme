@@ -1,0 +1,7 @@
+package com.example.chromeredirect;
+import android.accessibilityservice.AccessibilityService; import android.view.accessibility.*; import android.content.*; import android.net.Uri; import android.os.SystemClock; import org.json.*; import java.util.*;
+public class RedirectService extends AccessibilityService {
+ long last=0; public void onInterrupt(){}
+ public void onAccessibilityEvent(AccessibilityEvent e){if(!getSharedPreferences("rules",0).getBoolean("enabled",true)||SystemClock.elapsedRealtime()-last<2500)return; AccessibilityNodeInfo root=getRootInActiveWindow(); if(root==null||!"com.android.chrome".contentEquals(root.getPackageName()))return;
+ List<AccessibilityNodeInfo> nodes=root.findAccessibilityNodeInfosByViewId("com.android.chrome:id/url_bar"); for(AccessibilityNodeInfo n:nodes){if(n.isFocused()||n.getText()==null)continue; String h=MainActivity.host(n.getText().toString()); JSONObject j=MainActivity.rules(this); Iterator<String> it=j.keys(); while(it.hasNext()){String k=it.next(); if(h.equals(k)||h.endsWith("."+k)){String d=j.optString(k); String dh=MainActivity.host(d); Iterator<String> check=j.keys(); while(check.hasNext()){String other=check.next();if(dh.equals(other)||dh.endsWith("."+other))return;} last=SystemClock.elapsedRealtime(); try{Intent i=new Intent(Intent.ACTION_VIEW,Uri.parse(d));i.setPackage("com.android.chrome");i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);startActivity(i);}catch(Exception ex){} return;}}}}
+}
