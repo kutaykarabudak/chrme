@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chrome Redirect</string>
+    <string name="accessibility_service_label">Chrome Redirect</string>
+    <string name="accessibility_service_description">Chrome adres çubuğundaki eşleşen alan adlarını tanımlı HTTPS hedeflerine otomatik olarak yönlendirir.</string>
+
+    <string name="subtitle_header">Chrome için alan adı yönlendirme</string>
+    <string name="redirect_enabled_title">Yönlendirme etkin</string>
+    <string name="redirect_enabled_desc_on">Eşleşen adresler Chrome içinde otomatik yönlendirilir</string>
+    <string name="redirect_enabled_desc_off">Kurallar geçici olarak duraklatıldı</string>
+
+    <string name="accessibility_status_title">Erişilebilirlik Servisi</string>
+    <string name="accessibility_status_active">Servis etkin</string>
+    <string name="accessibility_status_inactive">Servis devre dışı</string>
+    <string name="open_accessibility_settings">Erişilebilirlik iznini aç</string>
+
+    <string name="add_rule_section_title">Yeni Kural</string>
+    <string name="source_domain_label">Kaynak alan adı</string>
+    <string name="source_domain_hint">ornek.com</string>
+    <string name="destination_url_label">Hedef HTTPS adresi</string>
+    <string name="destination_url_hint">https://google.com</string>
+    <string name="domain_matching_note">Tüm alt sayfa ve alt alan adları (www., mobil., /giris) sabit hedef adrese yönlendirilir. Yönlendirme öncesi kaynak site çok kısa süreliğine görünebilir.</string>
+    <string name="add_rule_button">Kural ekle</string>
+    <string name="error_invalid_or_same_https">Geçerli ve farklı HTTPS adresleri girin</string>
+
+    <string name="rules_section_title">Kurallar</string>
+    <string name="rules_count_badge">%1$d kural</string>
+    <string name="rules_empty_title">Henüz kural eklenmedi</string>
+    <string name="rules_empty_subtitle">Yukarıdaki formdan bir kaynak alan adı ve HTTPS hedefi ekleyin.</string>
+
+    <string name="delete_rule_action">Sil</string>
+    <string name="delete_rule_dialog_title">Kuralı sil</string>
+    <string name="delete_rule_dialog_message">Kural silinsin mi?</string>
+    <string name="dialog_cancel">İptal</string>
+
+    <string name="cd_delete_rule">%1$s kuralını sil</string>
+    <string name="cd_accessibility_icon">Erişilebilirlik servisi durumu</string>
+    <string name="cd_redirect_arrow">Yönlendirme hedefi</string>
+    <string name="cd_rules_empty">Kayıtlı kural yok</string>
+</resources>

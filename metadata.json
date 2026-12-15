@@ -1,0 +1,6 @@
+{
+  "name": "Chrome Redirect",
+  "description": "An Android Accessibility Service utility that automatically redirects matching domains in Chrome to configured HTTPS destinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
